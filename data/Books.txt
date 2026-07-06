@@ -1,0 +1,32 @@
+ProductID, ProductName, Price
+B1001, Clean Code, 41.65
+B1002, The Pragmatic Programmer, 46.61
+B1003, Design Patterns, 51.64
+B1004, Introduction to Algorithms, 69.55
+B1005, Python Crash Course, 31.93
+B1006, The Art of War, 10.48
+B1007, Atomic Habits, 15.58
+B1008, Deep Work, 13.76
+B1009, Sapiens, 17.91
+B1010, The Lean Startup, 18.35
+B1011, Rich Dad Poor Dad, 11.49
+B1012, Thinking Fast and Slow, 19.42
+B1013, Zero to One, 15.52
+B1014, Educated, 15.77
+B1015, The Alchemist, 12.21
+B1016, 1984, 9.54
+B1017, To Kill a Mockingbird, 9.89
+B1018, The Great Gatsby, 8.59
+B1019, Dune, 20.90
+B1020, Ender's Game, 13.79
+B1021, The Hitchhiker's Guide, 10.57
+B1022, Brave New World, 10.99
+B1023, Fahrenheit 451, 9.07
+B1024, The Catcher in the Rye, 10.59
+B1025, Of Mice and Men, 9.68
+B1026, Lord of the Flies, 7.27
+B1027, Animal Farm, 9.00
+B1028, The Road, 12.27
+B1029, Neuromancer, 14.10
+B1030, Snow Crash, 15.77
+B9999, StudentID_22215478_Demo, 0.01

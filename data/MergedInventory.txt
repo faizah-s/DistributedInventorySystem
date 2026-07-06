@@ -1,0 +1,122 @@
+ProductID, ProductName, Price
+C1030, Swim Trunks, 20.31
+B1028, The Road, 12.27
+B1017, To Kill a Mockingbird, 9.89
+B1019, Dune, 20.90
+G1002, Whole Wheat Bread, 0.99
+E1013, Phone Charger, 14.90
+C1016, Yoga Pants, 32.44
+B1006, The Art of War, 10.48
+B1013, Zero to One, 15.52
+B1008, Deep Work, 13.76
+B1029, Neuromancer, 14.10
+B1009, Sapiens, 17.91
+G1008, Brown Rice 2kg, 6.11
+B1027, Animal Farm, 9.00
+E1006, Webcam, 58.76
+E1010, Bluetooth Speaker, 48.43
+C1009, Baseball Cap, 13.35
+C1024, Compression Shirt, 22.47
+E1005, Monitor Stand, 33.96
+E1026, Mouse Pad XL, 23.93
+E1028, SD Card 64GB, 18.67
+B1016, 1984, 9.54
+B1021, The Hitchhiker's Guide, 10.57
+E1015, External SSD, 89.81
+E1004, HDMI Cable, 13.75
+G1027, Dark Chocolate 100g, 3.12
+E1014, Power Bank, 40.30
+C1007, Winter Jacket, 90.89
+C1014, Ankle Socks 3-Pack, 11.04
+B1024, The Catcher in the Rye, 10.59
+C1025, Cycling Gloves, 14.38
+B1026, Lord of the Flies, 7.27
+C9999, StudentID_22215478_Demo, 0.01
+E1025, Keyboard Wrist Rest, 19.13
+E1029, Thermal Paste, 10.48
+E1008, Laptop Stand, 43.73
+C1017, Windbreaker, 66.57
+B1011, Rich Dad Poor Dad, 11.49
+C1006, Casual Sneakers, 54.12
+C1023, Denim Jacket, 58.96
+E1024, Smart Plug, 15.22
+C1002, Slim Fit Jeans, 45.06
+B1001, Clean Code, 41.65
+C1010, Leather Belt, 19.51
+G1017, Spinach 200g, 2.98
+C1029, Oxford Shoes, 79.27
+G1011, Canned Tuna 185g, 2.37
+B1010, The Lean Startup, 18.35
+C1003, Hoodie, 34.82
+G1005, Cheddar Cheese 500g, 7.01
+G1013, Chickpeas 400g, 0.99
+G1003, Free Range Eggs 12pk, 4.41
+B1022, Brave New World, 10.99
+G1019, Avocado 2pk, 4.48
+E1002, Mechanical Keyboard, 80.91
+B1020, Ender's Game, 13.79
+C1001, Cotton T-Shirt, 12.89
+G1010, Tomato Sauce 400g, 0.99
+G1001, Organic Oats 1kg, 5.28
+C1026, Knit Beanie, 10.87
+G1018, Broccoli 500g, 2.85
+B1007, Atomic Habits, 15.58
+B1030, Snow Crash, 15.77
+B1005, Python Crash Course, 31.93
+G1028, Granola Bar 6pk, 5.73
+C1018, Cardigan, 36.01
+C1019, Linen Shirt, 30.12
+G1009, Pasta 500g, 2.72
+G1004, Almond Milk 1L, 4.66
+C1020, Board Shorts, 29.53
+C1012, Chino Pants, 43.06
+G1030, Coconut Oil 500ml, 9.52
+C1027, Fleece Pullover, 43.72
+G1024, Green Tea 20bags, 5.63
+E1019, Surge Protector, 20.90
+E1009, LED Desk Lamp, 28.63
+G1023, Mineral Water 6pk, 4.03
+E1001, Wireless Mouse, 26.77
+G1029, Instant Coffee 200g, 7.24
+G1022, Orange Juice 1L, 4.50
+G1012, Lentils 1kg, 4.74
+E1011, Noise Cancelling Headphones, 128.57
+G1025, Honey 500g, 5.81
+B1002, The Pragmatic Programmer, 46.61
+C1013, Tracksuit, 56.78
+B1023, Fahrenheit 451, 9.07
+E1018, Microphone, 73.94
+G1020, Banana 1kg, 1.32
+C1004, Running Shorts, 24.01
+B1003, Design Patterns, 51.64
+G1007, Olive Oil 500ml, 8.80
+B1025, Of Mice and Men, 9.68
+C1015, Sports Bra, 24.68
+E1020, Screen Cleaner Kit, 9.35
+C1005, Polo Shirt, 30.06
+G1026, Peanut Butter 400g, 6.15
+B1015, The Alchemist, 12.21
+C1028, Tank Top, 7.09
+G1015, Chicken Breast 1kg, 9.40
+E1007, USB Hub, 20.88
+C1008, Woolen Scarf, 16.03
+E1017, Graphics Tablet, 111.26
+G1021, Apple 1kg, 2.26
+G1014, Frozen Peas 750g, 1.51
+E1027, VGA Adapter, 10.58
+G1016, Salmon Fillet 300g, 7.73
+C1021, Thermal Undershirt, 16.30
+C1011, Dress Shirt, 40.61
+E1016, Wireless Earbuds, 70.39
+E1023, Mini Projector, 161.37
+B1012, Thinking Fast and Slow, 19.42
+E1003, USB Cable, 9.19
+C1022, Rain Coat, 76.27
+E1022, Cable Management Box, 16.29
+B1004, Introduction to Algorithms, 69.55
+G1006, Greek Yogurt 500g, 3.55
+B1014, Educated, 15.77
+B1018, The Great Gatsby, 8.59
+E1030, SATA Cable, 5.87
+E1012, Smart Watch, 201.37
+E1021, Ethernet Cable, 11.97

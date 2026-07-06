@@ -1,0 +1,32 @@
+ProductID, ProductName, Price
+G1001, Organic Oats 1kg, 5.28
+G1002, Whole Wheat Bread, 0.99
+G1003, Free Range Eggs 12pk, 4.41
+G1004, Almond Milk 1L, 4.66
+G1005, Cheddar Cheese 500g, 7.01
+G1006, Greek Yogurt 500g, 3.55
+G1007, Olive Oil 500ml, 8.80
+G1008, Brown Rice 2kg, 6.11
+G1009, Pasta 500g, 2.72
+G1010, Tomato Sauce 400g, 0.99
+G1011, Canned Tuna 185g, 2.37
+G1012, Lentils 1kg, 4.74
+G1013, Chickpeas 400g, 0.99
+G1014, Frozen Peas 750g, 1.51
+G1015, Chicken Breast 1kg, 9.40
+G1016, Salmon Fillet 300g, 7.73
+G1017, Spinach 200g, 2.98
+G1018, Broccoli 500g, 2.85
+G1019, Avocado 2pk, 4.48
+G1020, Banana 1kg, 1.32
+G1021, Apple 1kg, 2.26
+G1022, Orange Juice 1L, 4.50
+G1023, Mineral Water 6pk, 4.03
+G1024, Green Tea 20bags, 5.63
+G1025, Honey 500g, 5.81
+G1026, Peanut Butter 400g, 6.15
+G1027, Dark Chocolate 100g, 3.12
+G1028, Granola Bar 6pk, 5.73
+G1029, Instant Coffee 200g, 7.24
+G1030, Coconut Oil 500ml, 9.52
+G9999, StudentID_22215478_Demo, 0.01
